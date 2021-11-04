@@ -11,6 +11,7 @@ Text Networking:
 | "get text" | ["text", "text"] |
 
 - Ros pub/sub
+
 | topic | data | description | 
 | ----- | ----- | --------------- |
 | /nautilus | {"author": "name", "content": "Text Content" } | description |
