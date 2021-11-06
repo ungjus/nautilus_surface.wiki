@@ -19,6 +19,10 @@ Text Networking:
 | ----- | ----- | --------------- |
 | /nautilus | {"author": "name", "content": "Text Content" } | description |
 
-Video Networking:
+Video Networking (still working on it, finished by Sunday):
 
-- 
+| event name | data | description |
+| ----- | ----- | --------------- |
+| "send frame" | {"author": "name", "content": CompressedImage (UInt8) }| A single webcam frame |
+| "get frame" | ["name", CompressedImage (UInt8)] |
+ 
