@@ -23,6 +23,6 @@ Video Networking:
 
 | event name | data | description |
 | ----- | ----- | --------------- |
-| "send frame" | {"user": "name", "frame": Int16}| A single webcam frame from the user encoded as a jpeg.|
-| "get frame" | {"user": "name", "frame": Int16}| A single webcam frame from the other user encoded as a jpeg.|
+| "send frame" | {"user": "name", "frame": Int16}| A single webcam frame from the user.|
+| "get frame" | {"user": "name", "frame": Int16}| A single webcam frame from the other user.|
  
