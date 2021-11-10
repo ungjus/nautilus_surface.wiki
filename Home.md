@@ -19,7 +19,7 @@ Text Networking:
 | ----- | ----- | --------------- |
 | /nautilus | {"author": "name", "content": "Text Content" } | description |
 
-Video Networking (still working on it, finished by Sunday):
+Video Networking:
 
 | event name | data | description |
 | ----- | ----- | --------------- |
