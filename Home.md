@@ -11,14 +11,14 @@ Msgs will be objects in the form of: {"author": \<name\>, "body": \<content\>}
 
 | event name | data | description |
 | ----- | ----- | --------------- |
-| "Post Msg" | {"author": <name>, "body": <content> } | Send a message to post to the chat |
-| "Get all Msgs" | [<msg1>, <msg2>, ...] | Array of msgs; chat history |
+| "Post Msg" | {"author": \<name\>, "body": \<content\> } | Send a message to post to the chat |
+| "Get all Msgs" | [\<msg1\>, \<msg2\>, ...] | Array of msgs; chat history |
 
 ## Ros pub/sub ##
 
 | topic | data | description | 
 | ----- | ----- | --------------- |
-| /nautilus | [<msg1>, <msg2>, ...] | Array of all msgs in the chat. We will want to make sure to keep all previous messages in order to keep track of history |
+| /nautilus | [\<msg1\>, \<msg2\>, ...] | Array of all msgs in the chat. We will want to make sure to keep all previous messages in order to keep track of history |
 
 Video Networking:
 
