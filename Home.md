@@ -6,7 +6,7 @@ HOSTPORT-server: 4040
 
 Text Networking:
 
-Msgs will be objects in the form of: {"author": <name>, "body": <content>}
+Msgs will be objects in the form of: {"author": \<name\>, "body": \<content\>}
 ## SocketIo ##
 
 | event name | data | description |
