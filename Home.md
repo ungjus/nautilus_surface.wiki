@@ -18,7 +18,7 @@ Msgs will be objects in the form of: {"author": \<name\>, "body": \<content\>}
 
 | topic | data | description | 
 | ----- | ----- | --------------- |
-| /text_chat | [\<msg1\>, \<msg2\>, ...] | Array of all msgs in the chat. We will want to make sure to keep all previous messages in order to keep track of history |
+| /nautilus/text_chat | [\<msg1\>, \<msg2\>, ...] | Array of all msgs in the chat. We will want to make sure to keep all previous messages in order to keep track of history |
 
 Video Networking:
 
