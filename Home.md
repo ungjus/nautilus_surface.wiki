@@ -15,16 +15,19 @@ Msgs will be objects in the form of: {"author": \<name\>, "body": \<content\>}
 | "Get all Msgs" | [\<msg1\>, \<msg2\>, ...] | Array of msgs; chat history |
 | "Request Msgs" | none | Triggers Get all messages |
 
-## Ros pub/sub ##
+### Ros pub/sub ###
 
 | topic | data | description | 
 | ----- | ----- | --------------- |
 | /nautilus/text_chat | [\<msg1\>, \<msg2\>, ...] | Array of all msgs in the chat. We will want to make sure to keep all previous messages in order to keep track of history |
 
-Video Networking:
+## Video Networking ##
 
 | event name | data | description |
 | ----- | ----- | --------------- |
 | "send frame" | {"user": "name", "frame": Int16}| A single webcam frame from the user.|
 | "get frame" | {"user": "name", "frame": Int16}| A single webcam frame from the other user.|
+
+### ROS pub/sub ###
+
  
