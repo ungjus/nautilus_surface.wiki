@@ -28,7 +28,7 @@ Msgs will be objects in the form of: {"author": \<name\>, "frame": \<Int16 image
 | event name | data | description |
 | ----- | ----- | --------------- |
 | "send frame" | {"author": "name", "frame": Int16}| A single webcam frame from the user.|
-| "get frame" | [{"author": "name", "frame": Int16}]| A list of single webcam frames from each user.|
+| "get frames" | [{"author": "name", "frame": Int16}]| A list of single webcam frames from each user.|
 
 ### ROS pub/sub ###
 
