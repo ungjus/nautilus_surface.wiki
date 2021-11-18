@@ -29,6 +29,7 @@ Msgs will be objects in the form of: {"author": \<name\>, "frame": \<Int16 image
 | ----- | ----- | --------------- |
 | "send frame" | {"author": "name", "frame": Int16}| A single webcam frame from the user.|
 | "get frames" | [{"author": "name", "frame": Int16}]| A list of single webcam frames from each user.|
+| "Request frames" | none | Triggers get frames |
 
 ### ROS pub/sub ###
 
