@@ -23,16 +23,16 @@ Msgs will be objects in the form of: {"author": \<name\>, "body": \<content\>}
 
 ## Video Networking ##
 
-Msgs will be objects in the form of: {"author": \<name\>, "frame": \<Int16 image\>}
+Msgs will be objects in the form of: {"author": \<name\>, "frame": \<Base64 image\>}
 
 | event name | data | description |
 | ----- | ----- | --------------- |
-| "send frame" | {"author": "name", "frame": Int16}| A single webcam frame from the user.|
-| "Webcam Display" | {\<author\>: \<Int16 Frame\>} | A list of single webcam frames from each user.|
+| "send frame" | {"author": "name", "frame": Base64}| A single webcam frame from the user.|
+| "Webcam Display" | {\<author\>: \<Base64 Frame\>} | A list of single webcam frames from each user.|
 | "Request frames" | none | Triggers get frames |
 
 ### ROS pub/sub ###
 
 | topic | data | description | 
 | ----- | ----- | --------------- |
-| /nautilus/video_chat | {\<author\>: \<Int16 Frame\>} | Array of all frames of all users in video chat.
+| /nautilus/video_chat | {\<author\>: \<Base64 Frame\>} | Array of all frames of all users in video chat.
