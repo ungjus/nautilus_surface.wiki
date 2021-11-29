@@ -12,7 +12,7 @@ Msgs will be objects in the form of: {"author": \<name\>, "body": \<content\>}
 | event name | data | description |
 | ----- | ----- | --------------- |
 | "Post Msg" | {"author": \<name\>, "body": \<content\> } | Send a message to post to the chat |
-| "Get all Msgs" | [\<msg1\>, \<msg2\>, ...] | Array of msgs; chat history |
+| "Webcam Display" | [\<msg1\>, \<msg2\>, ...] | Array of msgs; chat history |
 | "Request Msgs" | none | Triggers Get all messages |
 
 ### Ros pub/sub ###
