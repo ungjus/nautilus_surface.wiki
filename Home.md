@@ -12,7 +12,7 @@ Msgs will be objects in the form of: {"author": \<name\>, "body": \<content\>}
 | event name | data | description |
 | ----- | ----- | --------------- |
 | "Post Msg" | {"author": \<name\>, "body": \<content\> } | Send a message to post to the chat |
-| "Webcam Display" | [\<msg1\>, \<msg2\>, ...] | Array of msgs; chat history |
+| "Text Chat" | [\<msg1\>, \<msg2\>, ...] | Array of msgs; chat history |
 | "Request Msgs" | none | Triggers Get all messages |
 
 ### Ros pub/sub ###
@@ -28,7 +28,7 @@ Msgs will be objects in the form of: {"author": \<name\>, "frame": \<Int16 image
 | event name | data | description |
 | ----- | ----- | --------------- |
 | "send frame" | {"author": "name", "frame": Int16}| A single webcam frame from the user.|
-| "get frames" | [{"author": "name", "frame": Int16}]| A list of single webcam frames from each user.|
+| "Webcam Display" | [{"author": "name", "frame": Int16}]| A list of single webcam frames from each user.|
 | "Request frames" | none | Triggers get frames |
 
 ### ROS pub/sub ###
